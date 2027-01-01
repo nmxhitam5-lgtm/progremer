@@ -1,4 +1,4 @@
-name: Build Progremer APK (Debug)
+name: Build Progremer APK (Debug )
 
 on:
   workflow_dispatch:
