@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "build",
+
+  // PROGEMER - mode ketat: SEMUA aksi butuh izin langsung dari kamu.
+  // "ask" = minta izin dulu. "deny" = langsung blokir. "allow" = langsung boleh.
+  "permissions": [
+    { "action": "*", "resource": "*", "effect": "ask" }
+  ]
+}

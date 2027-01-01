@@ -1,0 +1,11 @@
+{
+  "name": "Progremer",
+  "owner": "BOBY HRD",
+  "version": "0.1.0",
+  "description": "Agen coding dengan kontrol izin penuh dari pemilik.",
+  "logo": "assets/logo.svg",
+  "logo_type": "Karakter Tipografi",
+  "license": "MIT",
+  "free_only": true,
+  "default_permission": "ask"
+}

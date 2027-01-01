@@ -1,0 +1,14 @@
+# build/output
+android/build-manual/
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.keystore
+
+# nested upstream repo (dikelola terpisah)
+upstream-opencode/
+
+# OS/editor
+.DS_Store
+Thumbs.db
