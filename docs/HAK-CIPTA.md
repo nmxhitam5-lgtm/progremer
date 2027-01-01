@@ -1,3 +1,4 @@
+# HAK-CIPTA.md (Pendek)
 # Hak Cipta & Pencipta Progremer
 
 ## Pencipta / Pemegang hak cipta karya asli
@@ -6,7 +7,7 @@
 - Tahun: 2027
 
 ## Cakupan karya asli Progremer
-Hak cipta BOBY HRD berlaku untuk karya asli yang dibuat khusus untuk Progremer, termasuk:
+Hak cipta BOBY HRD berlaku untuk karya asli yang dibuat khusus untuk Progremer, meliputi:
 - Nama dan identitas produk Progremer
 - Lambang tipografi Progremer (`P` + `>_`) dan aset di `assets/`
 - Dokumen asli Progremer (`README.md`, `APP.md`, `docs/*` yang ditulis untuk Progremer)
