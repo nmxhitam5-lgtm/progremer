@@ -1,9 +1,9 @@
+
 <resources>
-    <style name="Theme.Progremer" parent="Theme.AppCompat.Light.NoActionBar">
-        <item name="colorPrimary">@color/progremer_green</item>
-        <item name="colorPrimaryDark">@color/progremer_green_dark</item>
-        <item name="colorAccent">@color/progremer_green</item>
+    <style name="Theme.Progremer" parent="@android:style/Theme.DeviceDefault.NoActionBar">
         <item name="android:windowBackground">@color/progremer_bg</item>
         <item name="android:statusBarColor">@color/progremer_green_dark</item>
+        <item name="android:navigationBarColor">@color/progremer_bg</item>
+        <item name="android:colorAccent">@color/progremer_green</item>
     </style>
 </resources>
